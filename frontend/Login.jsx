@@ -43,8 +43,8 @@ const Login = () => {
   return (
     <div className="login-container">
       <div className="login-card">
-        <h2>Welcome Back</h2>
-        <p>Manage your tasks efficiently</p>
+        <h2>Welcome Back 🌸</h2>
+        <p>Log in to browse our beautiful flower bouquets</p>
 
         <form onSubmit={handleLogin}>
           <div className="input-group">

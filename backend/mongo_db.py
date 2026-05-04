@@ -16,8 +16,9 @@ auth_source = os.getenv("db_auth_source")
 db_name = os.getenv("db_name")
 
 # Define collection names
-todos_collection_name = os.getenv("todos_collection_name")  # collection name for todos
-users_collection_name = os.getenv("users_collection_name")  # collection name for users
+products_collection_name = os.getenv("products_collection_name")  # collection name for flower products
+cart_collection_name = os.getenv("cart_collection_name")          # collection name for cart items
+users_collection_name = os.getenv("users_collection_name")        # collection name for users
 
 
 # Get a collection from the database by its name, creating it if it doesn't exist
@@ -48,6 +49,7 @@ def build_connection():
 
     return (
         client,
-        get_collection(db, todos_collection_name),
+        get_collection(db, products_collection_name),
+        get_collection(db, cart_collection_name),
         get_collection(db, users_collection_name),
     )

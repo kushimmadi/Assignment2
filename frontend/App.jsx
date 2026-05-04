@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Login from './Login';
-import TodoApp from './TodoApp';
+import FlowerShop from './FlowerShop';
 
 const ProtectedRoute = ({ children }) => {
   // Check if the user is authenticated (e.g., by checking localStorage). We choose to use localStorage because it allows the authentication state to persist across page refreshes, providing a better user experience.
@@ -26,7 +26,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<ProtectedRoute><TodoApp /></ProtectedRoute>} />
+        <Route path="/" element={<ProtectedRoute><FlowerShop /></ProtectedRoute>} />
         <Route path="/login" element={<ProtectedLoginRoute><Login /></ProtectedLoginRoute>} />
         <Route path="*" element={<NoMatch />} />
       </Routes>
